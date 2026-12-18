@@ -1,0 +1,36 @@
+/* Bloodied Rose. The fonts are Azoth's own, served from here so no one else sees who visits. */
+@font-face { font-family: "Grenze Gotisch"; src: url("/fonts/grenze-gotisch.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Grenze"; src: url("/fonts/grenze.ttf") format("truetype"); font-weight: 100 900; font-display: swap; }
+
+:root { --ground: #070506; --bone: #eee2d6; --text: #cfc2b6; --quiet: #8a7d72; --blood: #d6202c; --faint: #3a1215; }
+* { box-sizing: border-box; }
+html { background: var(--ground); }
+body { margin: 0; color: var(--text); font: 400 19px/1.6 "Grenze", Georgia, serif; }
+a { color: var(--bone); text-decoration-color: var(--blood); text-underline-offset: 3px; }
+a:hover { color: #fff; }
+main { max-width: 680px; margin: 0 auto; padding: 56px 24px 80px; }
+
+/* the name: |3 and |2 are the B and the R, in blood */
+.mark { font: 700 clamp(54px, 14vw, 104px)/1 "Grenze Gotisch", serif; color: var(--bone); letter-spacing: .01em; margin: 0; white-space: nowrap; }
+.mark .b { color: var(--blood); text-shadow: 0 0 22px rgba(214, 32, 44, .45); }
+.name { display: flex; align-items: center; gap: 14px; margin: 14px 0 0; color: var(--quiet);
+  font: 500 13px/1 "Grenze", serif; letter-spacing: .42em; text-transform: uppercase; }
+.name::before, .name::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--blood), transparent); }
+
+.hero { text-align: center; margin-bottom: 56px; }
+.emblem { width: 132px; height: 132px; display: block; margin: 0 auto 10px; }
+
+.work { display: flex; gap: 18px; align-items: flex-start; padding: 22px; border: 1px solid var(--faint); border-radius: 14px; }
+.work svg { width: 64px; height: 64px; flex: none; border-radius: 50%; }
+.work h2 { font: 400 32px/1.05 "Grenze Gotisch", serif; color: var(--bone); margin: 0 0 6px; }
+.work p { margin: 0 0 8px; }
+
+footer { margin-top: 56px; text-align: center; color: var(--quiet); font-size: 17px; }
+
+/* the privacy policy and any other plain page */
+.top { display: inline-block; text-decoration: none; margin-bottom: 36px; }
+.top .mark { font-size: 34px; }
+.doc h1 { font: 400 44px/1.05 "Grenze Gotisch", serif; color: var(--bone); margin: 0 0 6px; }
+.doc h2 { font: 500 23px/1.3 "Grenze", serif; color: var(--blood); margin: 36px 0 8px; }
+.doc .date { color: var(--quiet); margin: 0 0 28px; }
+.doc strong { color: var(--bone); font-weight: 500; }
