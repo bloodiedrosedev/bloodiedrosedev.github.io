@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bloodied Rose</title>
-<meta name="description" content="Bloodied Rose makes Azoth, a home screen for Android drawn as an alchemical circle, and Nationfall, in development.">
+<meta name="description" content="Bloodied Rose makes Azoth, a home screen for Android drawn as an alchemical circle, and Nationfall, a real-time strategy game for phones and PC, in development.">
 <link rel="stylesheet" href="/style.css?v=4">
 <link rel="icon" href="/emblem.svg" type="image/svg+xml">
 </head>
@@ -36,11 +36,24 @@
 </section>
 
 <section class="work">
-  <svg viewBox="0 0 64 64" aria-hidden="true">
-    <circle cx="32" cy="32" r="30.5" fill="#080506" stroke="#3a1215" stroke-width="1.5"/>
+  <svg viewBox="52 52 408 408" aria-hidden="true">
+    <defs><clipPath id="nationfall-map"><circle cx="256" cy="256" r="196"/></clipPath></defs>
+    <rect x="52" y="52" width="408" height="408" fill="#2b2118"/>
+    <g clip-path="url(#nationfall-map)">
+      <rect width="512" height="512" fill="#cc5450"/>
+      <path d="M30 300 C110 270 165 345 250 305 C305 280 335 385 490 360 L490 520 L30 520 Z" fill="#4a85d1" stroke="#2b2118" stroke-width="10"/>
+      <path d="M30 30 L232 30 C208 118 262 162 222 232 C190 286 118 252 30 300 Z" fill="#61b25c" stroke="#2b2118" stroke-width="10"/>
+      <path d="M298 30 L490 30 L490 360 C402 382 332 300 332 232 C332 160 280 118 298 30 Z" fill="#e0b245" stroke="#2b2118" stroke-width="10"/>
+      <path d="M70 395 C120 380 150 420 210 405" fill="none" stroke="#a9d3f0" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+      <path d="M380 120 l18 -30 l18 30 z M410 150 l15 -25 l15 25 z" fill="#8a7f72" stroke="#2b2118" stroke-width="4"/>
+    </g>
+    <circle cx="256" cy="256" r="104" fill="#2b2118" opacity=".35"/>
+    <circle cx="256" cy="256" r="96" fill="#cc5450" stroke="#fff" stroke-width="12"/>
+    <path d="M256 168 L278 228 L342 230 L291 268 L310 330 L256 293 L202 330 L221 268 L170 230 L234 228 Z" fill="#ffd726" stroke="#1a140e" stroke-width="9" stroke-linejoin="round"/>
   </svg>
   <div>
     <h2>Nationfall</h2>
+    <p>A real-time strategy game of nations and fronts, for Android phones and PC. Grow your towns, raise armies, draw your lines and take the map. Matches last 5 to 30 minutes.</p>
     <p class="soon">In development.</p>
   </div>
 </section>
